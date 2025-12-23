@@ -1,0 +1,34 @@
+﻿
+> madgics-agency@0.0.0 lint
+> eslint .
+
+
+C:\Madgics.antigravity\src\components\About.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Madgics.antigravity\src\components\Hero.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Madgics.antigravity\src\components\LogoCarousel.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Madgics.antigravity\src\components\Navbar.jsx
+  4:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Madgics.antigravity\src\components\RefreshRedirect.jsx
+  40:6  warning  React Hook useEffect has missing dependencies: 'location.pathname' and 'navigate'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Madgics.antigravity\src\components\Services.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Madgics.antigravity\src\components\Showcase.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Madgics.antigravity\src\components\Technologies.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Madgics.antigravity\src\pages\Portfolio.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+Γ£û 9 problems (8 errors, 1 warning)
+

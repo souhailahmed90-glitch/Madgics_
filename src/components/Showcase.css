@@ -1,0 +1,193 @@
+#showcase {
+    background: #000000;
+}
+
+.showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.project-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 400px;
+    cursor: pointer;
+}
+
+.project-card.large {
+    grid-column: span 2;
+    height: 500px;
+}
+
+.project-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.project-card:hover .project-bg {
+    transform: scale(1.15);
+}
+
+.project-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.2) 50%, transparent);
+    opacity: 0.8;
+    transition: opacity 0.5s;
+}
+
+.project-card:hover .project-overlay {
+    opacity: 0.6;
+}
+
+.project-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 2.5rem;
+    z-index: 10;
+    transform: translateY(10px);
+    transition: transform 0.5s;
+}
+
+.project-card:hover .project-info {
+    transform: translateY(0);
+}
+
+.project-year {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.5s;
+}
+
+.project-card:hover .project-year {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.project-cat {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--accent-primary);
+    display: block;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 10px rgba(201, 169, 97, 0.5);
+    font-weight: 700;
+}
+
+.project-title {
+    font-size: 2.5rem;
+    margin: 0;
+    line-height: 1;
+    color: white;
+    transition: text-shadow 0.3s;
+}
+
+.project-card:hover .project-title {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.project-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transform: scale(0) rotate(-45deg);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.project-card:hover .project-btn {
+    transform: scale(1) rotate(0);
+    background: var(--accent-primary);
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 20px var(--accent-glow);
+}
+
+.portfolio-section {
+    padding-top: 8rem;
+}
+
+@media (max-width: 768px) {
+    .portfolio-section {
+        padding-top: 6rem;
+    }
+
+    .showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .project-card {
+        height: 350px;
+        border-radius: 16px;
+    }
+
+    .project-card.large {
+        grid-column: span 1;
+        height: 350px;
+    }
+
+    .project-info {
+        padding: 1.75rem;
+    }
+
+    .project-cat {
+        font-size: clamp(0.7rem, 2vw, 0.8rem);
+        margin-bottom: 0.5rem;
+        line-height: 1.4;
+    }
+
+    .project-title {
+        font-size: clamp(1.5rem, 6vw, 1.8rem);
+        line-height: 1.2;
+    }
+
+    .project-btn {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        min-height: 48px;
+    }
+
+    .project-card:hover .project-bg {
+        transform: scale(1.05);
+    }
+
+    .project-card:active .project-bg {
+        transform: scale(1.02);
+    }
+}
